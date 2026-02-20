@@ -1,0 +1,19 @@
+# executables
+encrypt_decrypt
+cryption
+*.out
+
+# object files
+*.o
+
+# linux
+*.swp
+*.log
+
+# VSCode
+.vscode/
+
+# test outputs
+test/*.enc
+test/*.dec
+
